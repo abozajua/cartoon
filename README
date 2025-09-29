@@ -1,0 +1,35 @@
+cartoon README
+
+OVERVIEW:
+      My cartoon is the representation of myself coming back to home in the summer.
+      The label in the top-right has the miles of difference between my country and
+      Providence,USA. Then, when the I arrived to home, the label updates and tells
+      me that I am at home for a second. This will be repeated indefinite.
+      Additionally, when you click "space", the sun will change its color. You can
+      change and come back to the first color indefinite too.
+
+My cartoon has 6 classes: App, Constants, PaneOrganizer, MyFaceMover, MyFace, and House.
+They interact in the following ways:
+       - App is a stencil class that creates the top-level object, sets up the scene,
+         shows the stage, and sets the tittle.
+       - Constants is the class that keeps track of location, sizes and colors.
+       - PaneOrganizer is the top-level object and handles the graphical setup. It
+         contains the BorderPane, Pane, HBox, and StackPane.
+       - MyFaceMover handles the setup of the program logic.
+       - MyFace is the composite shape class to set up the face that will be moving.
+       - House sets up the composite shape house where the face is entering.
+
+DESIGN CHOICES:
+       I associated the MyFaceMover, MyFace, and House classes to the centerPane from
+       the PaneOrganizer class. It was necessary to be able to add the person and the
+       house compositions and to make the face moves in the designated space.
+
+SRC:
+       I tried to use a wider color palette with strong contrasts and light differences
+       between colors to enhance readability and understanding of the shapes to all users.
+
+
+KNOWN BUGS: The sun moves while the label changes its length since they are in the same
+            HBox pane.
+
+HOURS SPENT: This project took me approximately 16 hours to complete.
